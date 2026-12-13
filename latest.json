@@ -1,11 +1,11 @@
 {
-  "version": "0.12.1",
+  "version": "0.12.2",
   "date": "2026-12-13",
   "model": "VG-100",
-  "file": "bin/vox-guardian-fw-0.12.1.bin",
-  "size": 1077120,
-  "sha256": "5cfed0736d333b0db023125efe4476d16365fb28bc3e8dc0cb3759465823efcb",
-  "sig": "MEUCIQCM02PfoGuE7qUpd+HOf+ZqZJl+U9e1Htne6tNhF/F/QAIgBZF/tt0WhnnCxFzF/v8DW8YRpP7ID+5D7ZSuydUBpeU=",
+  "file": "bin/vox-guardian-fw-0.12.2.bin",
+  "size": 1077360,
+  "sha256": "e38618e542f0f8d624003a1b47048573ad9adcf5d0d432ce4e8a32514a551a03",
+  "sig": "MEUCIQDfq4auMhLXXP9mmaO82Af4M+FamuDnUtgMACo35TalHgIgdg/E9DU5m0eUQt7jEDNJ2Jh6lPl91Q4OPTPp8GoZcLg=",
   "notes": {
     "es": [
       "Primera versión que se instala desde la app",
