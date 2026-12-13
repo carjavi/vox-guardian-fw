@@ -1,17 +1,15 @@
 {
-  "version": "0.1.44",
+  "version": "0.1.45",
   "date": "2026-12-13",
-  "file": "app/vox-guardian-0.1.44.apk",
-  "size": 22016869,
-  "sha256": "764e968101907630e460442feb7ac9ee06777180fb964500ab1f149fe75cf073",
+  "file": "app/vox-guardian-0.1.45.apk",
+  "size": 22016893,
+  "sha256": "cb4d24d0695ae4246d33a8c87a1d7f78e225468c1d55a441f994631a7bdbb19b",
   "notes": {
     "es": [
-      "Ajustes se abre sin PIN",
-      "El PIN solo se pide para desvincular, cambiar el PIN o el correo y restablecer todo"
+      "Actualizaciones más clara: un solo enlace de GitHub y aviso bajo el botón"
     ],
     "en": [
-      "Settings opens without PIN",
-      "The PIN is only asked to unpair, change the PIN or the email and reset everything"
+      "Clearer Updates screen: one GitHub link and the answer below the button"
     ]
   }
 }
