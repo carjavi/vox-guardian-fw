@@ -1,8 +1,8 @@
-# Vox Guardian · firmware
+# Vox Guardian · descargas
 
-Versiones del firmware de **Vox Guardian**, una alarma de voz para vehículos basada en ESP32.
+Versiones del firmware y de la app Android de **Vox Guardian**, una alarma de voz para vehículos basada en ESP32.
 
-Este repositorio contiene solo los archivos compilados que la app instala en la alarma. No incluye el código fuente.
+Este repositorio contiene solo los archivos compilados: el firmware que la app instala en la alarma y el APK de la app (demo). No incluye el código fuente.
 
 ## Contenido
 
@@ -10,6 +10,12 @@ Este repositorio contiene solo los archivos compilados que la app instala en la 
 |---|---|
 | `latest.json` | Datos de la última versión: número, novedades, tamaño, huella SHA-256 y firma |
 | `bin/` | Firmware compilado de cada versión |
+| `app/` | Última versión de la app (APK) y sus datos en `app.json` |
+
+## Cómo se instala y se actualiza la app
+
+- **Primera vez:** descarga el `.apk` de la carpeta `app/` en un teléfono Android y ábrelo. Android pedirá permiso para instalar apps del navegador.
+- **Después:** en la app, **Ajustes → Actualizaciones → App**. La app descarga la versión nueva y Android pide confirmar. Los datos se conservan.
 
 ## Cómo se actualiza la alarma
 
