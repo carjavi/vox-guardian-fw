@@ -1,15 +1,17 @@
 {
-  "version": "0.1.42",
+  "version": "0.1.44",
   "date": "2026-12-13",
-  "file": "app/vox-guardian-0.1.42.apk",
-  "size": 22017117,
-  "sha256": "940086bf15754c5eea784fbc523a44f9e7569adcd7eff38b94b46de8354d2047",
+  "file": "app/vox-guardian-0.1.44.apk",
+  "size": 22016869,
+  "sha256": "764e968101907630e460442feb7ac9ee06777180fb964500ab1f149fe75cf073",
   "notes": {
     "es": [
-      "La app se actualiza sola desde Ajustes"
+      "Ajustes se abre sin PIN",
+      "El PIN solo se pide para desvincular, cambiar el PIN o el correo y restablecer todo"
     ],
     "en": [
-      "The app updates itself from Settings"
+      "Settings opens without PIN",
+      "The PIN is only asked to unpair, change the PIN or the email and reset everything"
     ]
   }
 }
