@@ -1,0 +1,19 @@
+{
+  "version": "0.12.1",
+  "date": "2026-12-13",
+  "model": "VG-100",
+  "file": "bin/vox-guardian-fw-0.12.1.bin",
+  "size": 1077120,
+  "sha256": "5cfed0736d333b0db023125efe4476d16365fb28bc3e8dc0cb3759465823efcb",
+  "sig": "MEUCIQCM02PfoGuE7qUpd+HOf+ZqZJl+U9e1Htne6tNhF/F/QAIgBZF/tt0WhnnCxFzF/v8DW8YRpP7ID+5D7ZSuydUBpeU=",
+  "notes": {
+    "es": [
+      "Primera versión que se instala desde la app",
+      "Incluye la conexión por Wi-Fi de la alarma"
+    ],
+    "en": [
+      "First version installed from the app",
+      "Includes the alarm Wi-Fi connection"
+    ]
+  }
+}
